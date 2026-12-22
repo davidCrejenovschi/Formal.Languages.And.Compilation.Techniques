@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.obj
+analizor_lex.c
+lex.yy.c
+gramatica.c
+gramatica.h
+*.tab.c
+*.tab.h
+*.output
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

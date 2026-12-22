@@ -1,0 +1,13 @@
+stari: start zero intreg punct fractie
+alfabet: 0123456789 .
+initiala: start
+finale: fractie
+
+tranzitii:
+start 0 zero
+start 123456789 intreg
+intreg 0123456789 intreg
+zero . punct
+intreg . punct
+punct 0123456789 fractie
+fractie 0123456789 fractie
