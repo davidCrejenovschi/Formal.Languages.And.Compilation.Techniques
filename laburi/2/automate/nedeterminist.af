@@ -1,0 +1,9 @@
+stari: p q r
+alfabet: ab
+initiala: p
+finale: r
+
+tranzitii:
+p ab p
+p a q
+q b r
