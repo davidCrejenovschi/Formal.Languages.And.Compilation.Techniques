@@ -1,4 +1,0 @@
-S -> aS | AB | c
-A -> a
-B -> bB
-C -> Cc | d
